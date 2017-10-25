@@ -10,3 +10,5 @@ Publicly available NIH data on grants, etc.
 * https://www.ncdc.noaa.gov/cdo-web/
 # List of Datasets by topic from some guy's GitHub
 * https://github.com/caesar0301/awesome-public-datasets
+# Global Research Identifier Database (GRID)
+* https://www.grid.ac/
